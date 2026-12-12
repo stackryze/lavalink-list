@@ -1,5 +1,4 @@
 [
-
     {
         "identifier": "Stackryze - v4",
         "host": "188.245.207.225",
@@ -10,5 +9,16 @@
         "authorId": "Sudheer",
         "website": "https://stackryze.com",
         "discord": "https://discord.gg/stackryze"
+    },
+    {
+        "identifier": "CrateHost Free - v4",
+        "host": "lavalink-free.cratehost.in",
+        "port": 443,
+        "password": "https://cratehost.in",
+        "secure": true,
+        "restVersion": "v4",
+        "authorId": "titanxdevz",
+        "website": "https://cratehost.in/lavalink",
+        "discord": "https://discord.gg/q3VXyb5Yef"
     }
 ]
